@@ -1,5 +1,5 @@
 
-# 🔐 TrueAuth — Basic Authentication System
+# 🔐 TrueAuth — Basic Authentication System 
 
 TrueAuth is a minimal authentication starter (Backend + React Frontend) that provides email OTP signup, password reset, Firebase Google sign-in, GitHub OAuth, and JWT-based sessions — focused only on authentication features.
 
